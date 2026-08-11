@@ -1,0 +1,8 @@
+Time=0  | Data=0000 | Even Parity=0 | Odd Parity=1
+Time=10 | Data=0001 | Even Parity=1 | Odd Parity=0
+Time=20 | Data=0011 | Even Parity=0 | Odd Parity=1
+Time=30 | Data=0111 | Even Parity=1 | Odd Parity=0
+Time=40 | Data=1010 | Even Parity=0 | Odd Parity=1
+Time=50 | Data=1011 | Even Parity=1 | Odd Parity=0
+Time=60 | Data=1100 | Even Parity=0 | Odd Parity=1
+Time=70 | Data=1111 | Even Parity=0 | Odd Parity=1
